@@ -1,0 +1,467 @@
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Wilna</title>
+    <link>https://yucun430-jpg.github.io/site1/en/</link>
+    <description>Recent content on Wilna</description>
+    <generator>Hugo</generator>
+    <language>en</language>
+    <lastBuildDate>Thu, 11 Dec 2025 00:00:00 +0000</lastBuildDate>
+    <atom:link href="https://yucun430-jpg.github.io/site1/en/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>AdapBlinker: Robust adaptive median filter approach to detect subtle eye blinks</title>
+      <link>https://yucun430-jpg.github.io/site1/en/papers/adapblinker/</link>
+      <pubDate>Thu, 11 Dec 2025 00:00:00 +0000</pubDate>
+      <guid>https://yucun430-jpg.github.io/site1/en/papers/adapblinker/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Deeploc: a CNN-LSTM framework for NLOS-aware localization in underwater sensor networks</title>
+      <link>https://yucun430-jpg.github.io/site1/en/papers/deeploc/</link>
+      <pubDate>Sat, 25 Oct 2025 00:00:00 +0000</pubDate>
+      <guid>https://yucun430-jpg.github.io/site1/en/papers/deeploc/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>WiMTI: A multitask learning model for WiFi-based identity and posture recognition</title>
+      <link>https://yucun430-jpg.github.io/site1/en/papers/wimti/</link>
+      <pubDate>Wed, 22 Oct 2025 00:00:00 +0000</pubDate>
+      <guid>https://yucun430-jpg.github.io/site1/en/papers/wimti/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>PowerNetMax: A DRL-GNN framework for IRS-Assisted IOT network optimization</title>
+      <link>https://yucun430-jpg.github.io/site1/en/papers/powernetmax/</link>
+      <pubDate>Thu, 09 Oct 2025 00:00:00 +0000</pubDate>
+      <guid>https://yucun430-jpg.github.io/site1/en/papers/powernetmax/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>AquaKey: Exploiting the Randomness of the Underwater Visible Light Communication Channel for Key Extraction</title>
+      <link>https://yucun430-jpg.github.io/site1/en/papers/aquakey/</link>
+      <pubDate>Thu, 06 Mar 2025 00:00:00 +0000</pubDate>
+      <guid>https://yucun430-jpg.github.io/site1/en/papers/aquakey/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>AdapBlinker: Robust adaptive median filter approach to detect subtle eye blinks</title>
+      <link>https://yucun430-jpg.github.io/site1/en/news/adapblinker/</link>
+      <pubDate>Wed, 01 Jan 2025 00:00:00 +0800</pubDate>
+      <guid>https://yucun430-jpg.github.io/site1/en/news/adapblinker/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Deeploc: a CNN-LSTM framework for NLOS-aware localization in underwater sensor networks</title>
+      <link>https://yucun430-jpg.github.io/site1/en/news/deeploc/</link>
+      <pubDate>Wed, 01 Jan 2025 00:00:00 +0800</pubDate>
+      <guid>https://yucun430-jpg.github.io/site1/en/news/deeploc/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>LiteIP-VTON: A Knowledge-Distilled Diffusion Model for Realistic and Efficient Virtual Try-On</title>
+      <link>https://yucun430-jpg.github.io/site1/en/news/liteip-vton/</link>
+      <pubDate>Wed, 01 Jan 2025 00:00:00 +0800</pubDate>
+      <guid>https://yucun430-jpg.github.io/site1/en/news/liteip-vton/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>PowerNetMax: A DRL-GNN framework for IRS-Assisted IOT network optimization</title>
+      <link>https://yucun430-jpg.github.io/site1/en/news/powernetmax/</link>
+      <pubDate>Wed, 01 Jan 2025 00:00:00 +0800</pubDate>
+      <guid>https://yucun430-jpg.github.io/site1/en/news/powernetmax/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>SCOPE-BIAS: SOCIAL CONTEXTUAL OPTIMIZATION FOR EVALUATING BIAS IN AI SYSTEMS</title>
+      <link>https://yucun430-jpg.github.io/site1/en/news/scope-bias/</link>
+      <pubDate>Wed, 01 Jan 2025 00:00:00 +0800</pubDate>
+      <guid>https://yucun430-jpg.github.io/site1/en/news/scope-bias/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Through-Wall Mobile Charging: Theory, Methodology, and Implementation</title>
+      <link>https://yucun430-jpg.github.io/site1/en/news/through-wall/</link>
+      <pubDate>Wed, 01 Jan 2025 00:00:00 +0800</pubDate>
+      <guid>https://yucun430-jpg.github.io/site1/en/news/through-wall/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>WiMIT: A multitask learning model for WiFi-based identity and posture recognition</title>
+      <link>https://yucun430-jpg.github.io/site1/en/news/wimit/</link>
+      <pubDate>Wed, 01 Jan 2025 00:00:00 +0800</pubDate>
+      <guid>https://yucun430-jpg.github.io/site1/en/news/wimit/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Wireless Charging for Uncertain Location Nodes</title>
+      <link>https://yucun430-jpg.github.io/site1/en/news/wireless-charging/</link>
+      <pubDate>Wed, 01 Jan 2025 00:00:00 +0800</pubDate>
+      <guid>https://yucun430-jpg.github.io/site1/en/news/wireless-charging/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>AutoDLAR: A Semi-supervised Cross-modal Contact-free Human Activity Recognition System</title>
+      <link>https://yucun430-jpg.github.io/site1/en/papers/autodlar/</link>
+      <pubDate>Sat, 11 May 2024 00:00:00 +0000</pubDate>
+      <guid>https://yucun430-jpg.github.io/site1/en/papers/autodlar/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Reliable Data Delivery in Underwater Optical Wireless Sensor Networks</title>
+      <link>https://yucun430-jpg.github.io/site1/en/papers/reliable-data-delivery/</link>
+      <pubDate>Wed, 11 Oct 2023 00:00:00 +0000</pubDate>
+      <guid>https://yucun430-jpg.github.io/site1/en/papers/reliable-data-delivery/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Minimizing Age of Information for Underwater Optical Wireless Sensor Networks</title>
+      <link>https://yucun430-jpg.github.io/site1/en/papers/minimizing-age-of-information/</link>
+      <pubDate>Tue, 29 Aug 2023 00:00:00 +0000</pubDate>
+      <guid>https://yucun430-jpg.github.io/site1/en/papers/minimizing-age-of-information/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Lei Wang</title>
+      <link>https://yucun430-jpg.github.io/site1/en/people/leiwang/</link>
+      <pubDate>Sun, 30 Apr 2000 14:27:08 +0800</pubDate>
+      <guid>https://yucun430-jpg.github.io/site1/en/people/leiwang/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Acoustic Sensing and Acoustic Localization</title>
+      <link>https://yucun430-jpg.github.io/site1/en/research/acoustic/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://yucun430-jpg.github.io/site1/en/research/acoustic/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Dandan Wang</title>
+      <link>https://yucun430-jpg.github.io/site1/en/people/wangdandan/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://yucun430-jpg.github.io/site1/en/people/wangdandan/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Deyun An</title>
+      <link>https://yucun430-jpg.github.io/site1/en/people/andeyun/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://yucun430-jpg.github.io/site1/en/people/andeyun/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Gongming Shi</title>
+      <link>https://yucun430-jpg.github.io/site1/en/people/shigongming/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://yucun430-jpg.github.io/site1/en/people/shigongming/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Hairui Chen</title>
+      <link>https://yucun430-jpg.github.io/site1/en/people/chenhairui/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://yucun430-jpg.github.io/site1/en/people/chenhairui/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Hanmo Li</title>
+      <link>https://yucun430-jpg.github.io/site1/en/people/lihanmo/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://yucun430-jpg.github.io/site1/en/people/lihanmo/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Hao Yuan</title>
+      <link>https://yucun430-jpg.github.io/site1/en/people/yuanhao/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://yucun430-jpg.github.io/site1/en/people/yuanhao/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Jiale Song</title>
+      <link>https://yucun430-jpg.github.io/site1/en/people/songjiale/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://yucun430-jpg.github.io/site1/en/people/songjiale/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Jiancheng Chi</title>
+      <link>https://yucun430-jpg.github.io/site1/en/people/jianchengchi/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://yucun430-jpg.github.io/site1/en/people/jianchengchi/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Jianhua Hong</title>
+      <link>https://yucun430-jpg.github.io/site1/en/people/hongjianhua/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://yucun430-jpg.github.io/site1/en/people/hongjianhua/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Jiaxu Zhang</title>
+      <link>https://yucun430-jpg.github.io/site1/en/people/zhangjiaxu/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://yucun430-jpg.github.io/site1/en/people/zhangjiaxu/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Jingbin Liu</title>
+      <link>https://yucun430-jpg.github.io/site1/en/people/liujingbin/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://yucun430-jpg.github.io/site1/en/people/liujingbin/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Jingchi Zhang</title>
+      <link>https://yucun430-jpg.github.io/site1/en/people/zhangjingchi/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://yucun430-jpg.github.io/site1/en/people/zhangjingchi/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Kehao A</title>
+      <link>https://yucun430-jpg.github.io/site1/en/people/akehao/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://yucun430-jpg.github.io/site1/en/people/akehao/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Lei Guo</title>
+      <link>https://yucun430-jpg.github.io/site1/en/people/guolei/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://yucun430-jpg.github.io/site1/en/people/guolei/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Niman Wu</title>
+      <link>https://yucun430-jpg.github.io/site1/en/people/wuniman/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://yucun430-jpg.github.io/site1/en/people/wuniman/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Qiang Li</title>
+      <link>https://yucun430-jpg.github.io/site1/en/people/liqiang/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://yucun430-jpg.github.io/site1/en/people/liqiang/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Qihang He</title>
+      <link>https://yucun430-jpg.github.io/site1/en/people/heqihang/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://yucun430-jpg.github.io/site1/en/people/heqihang/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Qingyuan Liu</title>
+      <link>https://yucun430-jpg.github.io/site1/en/people/liuqingyuan/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://yucun430-jpg.github.io/site1/en/people/liuqingyuan/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Qiuzi Tao</title>
+      <link>https://yucun430-jpg.github.io/site1/en/people/taoqiuzi/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://yucun430-jpg.github.io/site1/en/people/taoqiuzi/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Sen Liang</title>
+      <link>https://yucun430-jpg.github.io/site1/en/people/liangsen/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://yucun430-jpg.github.io/site1/en/people/liangsen/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Shandi Zhang</title>
+      <link>https://yucun430-jpg.github.io/site1/en/people/zhangshandi/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://yucun430-jpg.github.io/site1/en/people/zhangshandi/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Shengjie Li</title>
+      <link>https://yucun430-jpg.github.io/site1/en/people/lishengjie/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://yucun430-jpg.github.io/site1/en/people/lishengjie/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Shiqi Shao</title>
+      <link>https://yucun430-jpg.github.io/site1/en/people/shaoshiqi/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://yucun430-jpg.github.io/site1/en/people/shaoshiqi/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Sixu Chen</title>
+      <link>https://yucun430-jpg.github.io/site1/en/people/chensixu/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://yucun430-jpg.github.io/site1/en/people/chensixu/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Siyu Liu</title>
+      <link>https://yucun430-jpg.github.io/site1/en/people/liusiyu/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://yucun430-jpg.github.io/site1/en/people/liusiyu/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Tianyuan Zou</title>
+      <link>https://yucun430-jpg.github.io/site1/en/people/zoutianyuan/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://yucun430-jpg.github.io/site1/en/people/zoutianyuan/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Wenkai Xu</title>
+      <link>https://yucun430-jpg.github.io/site1/en/people/xuwenkai/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://yucun430-jpg.github.io/site1/en/people/xuwenkai/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Wireless Sensing</title>
+      <link>https://yucun430-jpg.github.io/site1/en/research/wireless-sensing/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://yucun430-jpg.github.io/site1/en/research/wireless-sensing/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Xiaolin Zhang</title>
+      <link>https://yucun430-jpg.github.io/site1/en/people/zhangxiaolin/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://yucun430-jpg.github.io/site1/en/people/zhangxiaolin/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Xiaoyu Zhou</title>
+      <link>https://yucun430-jpg.github.io/site1/en/people/zhouxiaoyu/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://yucun430-jpg.github.io/site1/en/people/zhouxiaoyu/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Xichen Gao</title>
+      <link>https://yucun430-jpg.github.io/site1/en/people/gaoxichen/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://yucun430-jpg.github.io/site1/en/people/gaoxichen/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Xinxin Lu</title>
+      <link>https://yucun430-jpg.github.io/site1/en/people/luxinxin/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://yucun430-jpg.github.io/site1/en/people/luxinxin/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Yanan Su</title>
+      <link>https://yucun430-jpg.github.io/site1/en/people/suyanan/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://yucun430-jpg.github.io/site1/en/people/suyanan/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Yidi Gu</title>
+      <link>https://yucun430-jpg.github.io/site1/en/people/guyidi/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://yucun430-jpg.github.io/site1/en/people/guyidi/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Yongxin Gao</title>
+      <link>https://yucun430-jpg.github.io/site1/en/people/gaoyongxin/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://yucun430-jpg.github.io/site1/en/people/gaoyongxin/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Yucheng Wang</title>
+      <link>https://yucun430-jpg.github.io/site1/en/people/wangyucheng/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://yucun430-jpg.github.io/site1/en/people/wangyucheng/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Yufeng Gao</title>
+      <link>https://yucun430-jpg.github.io/site1/en/people/gaoyufeng/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://yucun430-jpg.github.io/site1/en/people/gaoyufeng/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Yunbo Chen</title>
+      <link>https://yucun430-jpg.github.io/site1/en/people/chenyunbo/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://yucun430-jpg.github.io/site1/en/people/chenyunbo/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Yunqi Liu</title>
+      <link>https://yucun430-jpg.github.io/site1/en/people/liuyunqi/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://yucun430-jpg.github.io/site1/en/people/liuyunqi/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Zhaohui Wang</title>
+      <link>https://yucun430-jpg.github.io/site1/en/people/wangzhaohui/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://yucun430-jpg.github.io/site1/en/people/wangzhaohui/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Zhenbin Wu</title>
+      <link>https://yucun430-jpg.github.io/site1/en/people/wuzhenbin/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://yucun430-jpg.github.io/site1/en/people/wuzhenbin/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Zhenquan Qin</title>
+      <link>https://yucun430-jpg.github.io/site1/en/people/zhenquanqin/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://yucun430-jpg.github.io/site1/en/people/zhenquanqin/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Zhihuan Wang</title>
+      <link>https://yucun430-jpg.github.io/site1/en/people/wangzhihuan/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://yucun430-jpg.github.io/site1/en/people/wangzhihuan/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Zhipeng Zhang</title>
+      <link>https://yucun430-jpg.github.io/site1/en/people/zhangzhipeng/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://yucun430-jpg.github.io/site1/en/people/zhangzhipeng/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Zhiyi Zhou</title>
+      <link>https://yucun430-jpg.github.io/site1/en/people/zhouzhiyi/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://yucun430-jpg.github.io/site1/en/people/zhouzhiyi/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Ziheng Lu</title>
+      <link>https://yucun430-jpg.github.io/site1/en/people/luziheng/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://yucun430-jpg.github.io/site1/en/people/luziheng/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>加入我们</title>
+      <link>https://yucun430-jpg.github.io/site1/en/joinus/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://yucun430-jpg.github.io/site1/en/joinus/</guid>
+      <description></description>
+    </item>
+  </channel>
+</rss>
